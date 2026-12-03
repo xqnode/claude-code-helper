@@ -147,3 +147,7 @@ cargo test
 ## License
 
 MIT
+
+---
+
+维护者：[程序员青戈](https://github.com/xqnode) · 更多 AI 应用开发与 Agent 实战教程见 [青戈AI小栈（ai.codenice.cn）](https://ai.codenice.cn/)。
